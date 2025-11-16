@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    color: #000000;
+    line-height: 1.6;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#EBD5AB;
+    padding: 15px 40px;
+    color: rgb(0, 0, 0);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 80px;
+  
+}
+
+.logo h1 {
+    font-size: 64px;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+    font-size: 1em;
+
+}
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+    gap: 30px;
+}
+
+.left-section {
+    width: 70%;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.left-section h1 {
+    color: #000000;
+    margin-bottom: 30px;
+    justify-self: center;
+}
+
+.main-image {
+    width: 1000px;          
+  height: 450px;                      
+  justify-content: center;
+  display: flex;
+  justify-content: center;
+  margin: 0%;
+  padding-left: 60px;
+  padding-right: 70px;
+  overflow: hidden;
+}
+
+
+.left-section p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.right-section {
+    width: 28%;
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+   border: 1px solid #eeeeee;
+}
+
+.right-section h3 {
+    color: #000000;
+    margin-bottom: 15px;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.right-section ul {
+    text-decoration: none;
+    list-style: none;
+    padding-left: 10px;
+}
+
+.right-section li {
+    background-color: #EBD5AB;
+    margin: 8px 0;
+    padding: 10px 12px;
+    border-radius: 5px
+;
+}
+.right-section li:hover {
+    background-color: #d4b483;
+    cursor: pointer;
+}
+.navbar a:hover {
+    background-color: #d4b483;
+    cursor: pointer;
+}
+@media (max-width: 1080px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .main-content {
+        flex-direction: column;
+    }
+
+    .left-section, .right-section {
+        width: 100%;
+    }
+
+    .main-image {
+        width: 100%;
+        height: auto;
+        padding-left: 0;
+    }
+}
